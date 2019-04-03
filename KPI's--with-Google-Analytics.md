@@ -1,4 +1,4 @@
-# KPI’s
+# KPI’s with Google Analytics
 
 
 ## Audience
@@ -16,3 +16,9 @@
 **5. Average page load time:** The average page load time.
 
 **6. Average time on page:** average time a visitor stays on the page.
+
+## Acquisition
+
+**7. Number of newsletter opens:** you can monitor your newsletter campaigns by adding the corresponding parameters to the URLs in the newsletter. These are then identified by Google Analytics.
+
+
